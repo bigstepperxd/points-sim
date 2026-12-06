@@ -1,0 +1,2 @@
+points-sim report — 2026-12-06T17:00:35.625251Z
+points_today: 2600.0
